@@ -1,5 +1,5 @@
 # ps-Find-MaliciousVSCExtensions
-Identifies and optionally removes malicious Visual Studio Code extensions
+ A Powershell script that identifies and optionally removes malicious Visual Studio Code extensions from your computer.
 
 ## PARAMETER
 
